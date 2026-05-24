@@ -1,0 +1,35 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+venv/
+ENV/
+env/
+.venv/
+.idea/
+.vscode/
+*.swp
+*.swo
+.ipynb_checkpoints/
+# keep notebooks if you want to edit them in GitHub; uncomment next line to ignore all notebooks
+# *.ipynb
+models/*.pt
+models/*.pkl
+models/*.onnx
+datasets/
+data/raw/
+data/processed/
+outputs/
+.env
+*.local
+.DS_Store
+Thumbs.db
+logs/*.log
+.pytest_cache/
+.coverage
+htmlcov/
+/content/

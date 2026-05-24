@@ -1,0 +1,19 @@
+{
+  "egg": {"kcal_per_100g": 155, "protein_per_100g": 13.0, "carbs_per_100g": 1.1, "fat_per_100g": 11.0, "density_g_cm3": 1.03, "source": "USDA", "sample_count": 42},
+  "boiled_egg": {"kcal_per_100g": 155, "protein_per_100g": 13.0, "carbs_per_100g": 1.1, "fat_per_100g": 11.0, "density_g_cm3": 1.03, "source": "USDA", "sample_count": 20},
+  "rice": {"kcal_per_100g": 130, "protein_per_100g": 2.7, "carbs_per_100g": 28.2, "fat_per_100g": 0.3, "density_g_cm3": 0.75, "source": "nutrition5k", "sample_count": 38},
+  "white_rice": {"kcal_per_100g": 130, "protein_per_100g": 2.7, "carbs_per_100g": 28.2, "fat_per_100g": 0.3, "density_g_cm3": 0.75, "source": "USDA", "sample_count": 24},
+  "chicken": {"kcal_per_100g": 165, "protein_per_100g": 31.0, "carbs_per_100g": 0.0, "fat_per_100g": 3.6, "density_g_cm3": 1.05, "source": "USDA", "sample_count": 29},
+  "grilled_chicken": {"kcal_per_100g": 165, "protein_per_100g": 31.0, "carbs_per_100g": 0.0, "fat_per_100g": 3.6, "density_g_cm3": 1.05, "source": "USDA", "sample_count": 15},
+  "broccoli": {"kcal_per_100g": 34, "protein_per_100g": 2.8, "carbs_per_100g": 7.0, "fat_per_100g": 0.4, "density_g_cm3": 0.40, "source": "nutrition5k", "sample_count": 15},
+  "tomato": {"kcal_per_100g": 18, "protein_per_100g": 0.9, "carbs_per_100g": 3.9, "fat_per_100g": 0.2, "density_g_cm3": 0.95, "source": "USDA", "sample_count": 10},
+  "cucumber": {"kcal_per_100g": 15, "protein_per_100g": 0.7, "carbs_per_100g": 3.6, "fat_per_100g": 0.1, "density_g_cm3": 0.96, "source": "USDA", "sample_count": 10},
+  "potato": {"kcal_per_100g": 77, "protein_per_100g": 2.0, "carbs_per_100g": 17.0, "fat_per_100g": 0.1, "density_g_cm3": 0.78, "source": "USDA", "sample_count": 12},
+  "bread": {"kcal_per_100g": 265, "protein_per_100g": 9.0, "carbs_per_100g": 49.0, "fat_per_100g": 3.2, "density_g_cm3": 0.27, "source": "USDA", "sample_count": 12},
+  "apple": {"kcal_per_100g": 52, "protein_per_100g": 0.3, "carbs_per_100g": 13.8, "fat_per_100g": 0.2, "density_g_cm3": 0.84, "source": "USDA", "sample_count": 12},
+  "banana": {"kcal_per_100g": 89, "protein_per_100g": 1.1, "carbs_per_100g": 22.8, "fat_per_100g": 0.3, "density_g_cm3": 0.94, "source": "USDA", "sample_count": 12},
+  "fish": {"kcal_per_100g": 206, "protein_per_100g": 22.0, "carbs_per_100g": 0.0, "fat_per_100g": 12.0, "density_g_cm3": 1.05, "source": "USDA", "sample_count": 12},
+  "beef": {"kcal_per_100g": 250, "protein_per_100g": 26.0, "carbs_per_100g": 0.0, "fat_per_100g": 15.0, "density_g_cm3": 1.05, "source": "USDA", "sample_count": 12},
+  "pasta": {"kcal_per_100g": 158, "protein_per_100g": 5.8, "carbs_per_100g": 30.9, "fat_per_100g": 0.9, "density_g_cm3": 0.60, "source": "USDA", "sample_count": 12},
+  "cheese": {"kcal_per_100g": 402, "protein_per_100g": 25.0, "carbs_per_100g": 1.3, "fat_per_100g": 33.0, "density_g_cm3": 1.03, "source": "USDA", "sample_count": 12}
+}

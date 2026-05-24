@@ -1,0 +1,19 @@
+[build]
+builder = "DOCKERFILE"
+dockerfilePath = "Dockerfile"
+
+[deploy]
+startCommand = "./start.sh"
+healthcheckPath = "/health"
+healthcheckTimeout = 120
+restartPolicyType = "ON_FAILURE"
+maxRestarts = 5
+
+[deploy.env]
+PORT = "8000"
+ENVIRONMENT = "production"
+LOG_LEVEL = "INFO"
+YOLO_WEIGHTS_PATH = "/app/models/yolo_food_items_seg.pt"
+WEIGHT_ESTIMATOR_PATH = "/app/models/weight_estimator.pkl"
+NUTRITION_MAPPING_PATH = "/app/labels/nutrition_mapping.json"
+ENABLE_DEPTH = "false"

@@ -1,0 +1,17 @@
+egg
+boiled_egg
+rice
+white_rice
+chicken
+grilled_chicken
+broccoli
+tomato
+cucumber
+potato
+bread
+apple
+banana
+fish
+beef
+pasta
+cheese
